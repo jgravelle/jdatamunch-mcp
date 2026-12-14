@@ -2444,6 +2444,12 @@ def main(argv: Optional[list] = None):
         prog="jdatamunch-mcp",
         description="Run the jDataMunch MCP stdio server.",
     )
+    parser.add_argument(
+        "-V",
+        "--version",
+        action="version",
+        version=f"%(prog)s {__version__}",
+    )
     parser.parse_args(argv)
 
     # Import the local embedding backend here, on the main thread, before the
