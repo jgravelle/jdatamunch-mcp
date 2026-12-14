@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+### Fixed - `jdatamunch-mcp --version` prints the version
+
+`jdatamunch-mcp --version` exited with code 2, because the command line knew
+no such flag. `--version` and `-V` now print `jdatamunch-mcp <version>` and
+exit 0, the same form as `jcodemunch-mcp` and `jdocmunch-mcp`. The version is
+the one the server reports in `serverInfo`. Reported in issue #23.
+
 ## [1.33.4] - 2026-11-25
 
 ### Fixed - a trimmed `get_rows` or `sample_rows` reply carries data again
