@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.33.5] - 2026-12-14
+
 ### Fixed - `jdatamunch-mcp --version` prints the version
 
 `jdatamunch-mcp --version` exited with code 2, because the command line knew
